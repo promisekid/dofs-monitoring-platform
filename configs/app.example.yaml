@@ -1,0 +1,32 @@
+app:
+  name: dofs-monitoring-platform
+  env: dev
+
+server:
+  tcp_host: 0.0.0.0
+  tcp_port: 19001
+  http_port: 18080
+  device_offline_after_ms: 3000
+
+simulation:
+  device_id: DEV-001
+  sample_rate_hz: 1000
+  channel_count: 4
+  samples_per_channel: 64
+  reconnect_delay_ms: 1000
+
+processing:
+  vibration_warning: 0.60
+  vibration_critical: 0.85
+  energy_warning: 10.0
+  energy_critical: 18.0
+  cooldown_ms: 800
+  normalization_scale: 32768.0
+
+storage:
+  backend: memory
+  mysql_host: 127.0.0.1
+  mysql_port: 3306
+  mysql_database: dofs_monitoring
+  mysql_user: root
+  mysql_password: change_me

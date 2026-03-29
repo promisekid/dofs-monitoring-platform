@@ -1,0 +1,89 @@
+{
+  "version": 4,
+  "configurePresets": [
+    {
+      "name": "windows-debug",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "DOFS_BUILD_TESTS": "ON",
+        "DOFS_BUILD_DESKTOP": "ON"
+      }
+    },
+    {
+      "name": "windows-relwithdebinfo",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/relwithdebinfo",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "DOFS_BUILD_TESTS": "ON",
+        "DOFS_BUILD_DESKTOP": "ON"
+      }
+    },
+    {
+      "name": "windows-debug-qt",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/qt-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "DOFS_BUILD_TESTS": "ON",
+        "DOFS_BUILD_DESKTOP": "ON",
+        "DOFS_ENABLE_QT_DESKTOP": "ON"
+      }
+    },
+    {
+      "name": "windows-debug-qt-cuda",
+      "generator": "Ninja",
+      "binaryDir": "${sourceDir}/build/qt-cuda-debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug",
+        "DOFS_BUILD_TESTS": "ON",
+        "DOFS_BUILD_DESKTOP": "ON",
+        "DOFS_ENABLE_QT_DESKTOP": "ON",
+        "DOFS_ENABLE_CUDA": "ON"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build-debug",
+      "configurePreset": "windows-debug"
+    },
+    {
+      "name": "build-relwithdebinfo",
+      "configurePreset": "windows-relwithdebinfo"
+    },
+    {
+      "name": "build-debug-qt",
+      "configurePreset": "windows-debug-qt"
+    },
+    {
+      "name": "build-debug-qt-cuda",
+      "configurePreset": "windows-debug-qt-cuda"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "test-debug",
+      "configurePreset": "windows-debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "test-debug-qt",
+      "configurePreset": "windows-debug-qt",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "test-debug-qt-cuda",
+      "configurePreset": "windows-debug-qt-cuda",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}

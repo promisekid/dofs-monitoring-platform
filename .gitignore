@@ -1,0 +1,40 @@
+# Build outputs
+/build/
+/out/
+/dist/
+
+# IDE
+/.vs/
+/.idea/
+/.vscode/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+
+# CMake
+/CMakeUserPresets.json
+/CMakeCache.txt
+/compile_commands.json
+/cmake-build-*/
+
+# Logs and runtime files
+*.log
+*.tmp
+*.bak
+
+# Local-only dev data
+/.dev/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+
+# Local configuration
+configs/local.*
+
+# Database dumps
+*.sql.tmp

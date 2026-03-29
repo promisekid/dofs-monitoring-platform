@@ -1,0 +1,14 @@
+{
+  "name": "dofs-monitoring-platform",
+  "version-string": "0.2.0",
+  "builtin-baseline": "4d9b4c3db1a6ffca5e87d4953ea05559cc49f3ee",
+  "dependencies": [
+    "asio",
+    "fmt",
+    "gtest",
+    "mysql-connector-cpp",
+    "nlohmann-json",
+    "spdlog",
+    "yaml-cpp"
+  ]
+}
